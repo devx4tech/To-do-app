@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevX | To-Do App</title>
+    <!-- Google Font
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    Font Awesome
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+    <link rel="stylesheet" href="fontawesome-free-6.5.1-web/css/all.css">
+    <script src="fontawesome-free-6.5.1-web/js/all.js"></script>
+    <link rel="stylesheet" href="cssfld/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="todo-app">
+
+            <!-- Header -->
+
+            <div class="header">
+
+                <h1>
+                    <i class="fas fa-list-check"></i>
+                    DevX To-Do
+                </h1>
+
+                <button id="themeToggle">
+
+                    <i class="fas fa-moon"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Input -->
+
+            <div class="input-box">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Add a new task...">
+
+                <button id="addTask">
+
+                    <i class="fas fa-plus"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <!-- <i class="fas fa-search"></i> -->
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search task...">
+
+            </div>
+
+            <!-- Filters -->
+
+            <div class="filters">
+
+                <button class="filter active"
+                data-filter="all">
+
+                    All
+
+                </button>
+
+                <button class="filter"
+                data-filter="active">
+
+                    Active
+
+                </button>
+
+                <button class="filter"
+                data-filter="completed">
+
+                    Completed
+
+                </button>
+
+            </div>
+
+            <!-- Statistics -->
+
+            <div class="stats">
+
+                <div class="card">
+
+                    <h2 id="totalTasks">0</h2>
+
+                    <p>Total</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h2 id="activeTasks">0</h2>
+
+                    <p>Active</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h2 id="completedTasks">0</h2>
+
+                    <p>Done</p>
+
+                </div>
+
+            </div>
+
+            <!-- Task List -->
+
+            <ul id="taskList"></ul>
+
+            <!-- Footer -->
+
+            <div class="footer">
+
+                <span id="taskCount">
+
+                    0 Tasks
+
+                </span>
+
+                <button id="clearCompleted">
+
+                    Clear Completed
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+  
+    <!-- EDIT TASK MODAL -->
+
+    
+    <div class="modal" id="editModal">
+
+        <div class="modal-box">
+
+            <h2>Edit Task</h2>
+
+            <input
+                type="text"
+                id="editTaskInput"
+                placeholder="Update your task">
+
+            <div class="modal-buttons">
+
+                <button id="cancelEdit" class="cancel-btn">
+                    Cancel
+                </button>
+
+                <button id="saveEdit" class="save-btn">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+        
+    
+    
+
+<script src="jsfld/script.js"></script>
+
+</body>
+
+</html>
